@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "6D8ZH7SV3/U=",
+  "dgSpecHash": "0/ei/CU7Fvo=",
   "success": true,
   "projectFilePath": "D:\\Programming\\C#\\Backend\\TeacherPlatform\\TeacherPlatform.Application\\TeacherPlatform.Application.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL precision 7520\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\DELL precision 7520\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
+    "C:\\Users\\DELL precision 7520\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\2.1.0\\microsoft.extensions.dependencyinjection.abstractions.2.1.0.nupkg.sha512"
+  ],
   "logs": []
 }
